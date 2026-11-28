@@ -7,7 +7,7 @@
     "dev": "vite",
     "dev:full": "vercel dev",
     "build": "tsc -b && vite build",
-    "vercel-build": "node scripts/require-db.mjs && prisma generate && prisma migrate deploy && npm run build",
+    "vercel-build": "prisma generate && prisma migrate deploy && npm run build",
     "postinstall": "prisma generate",
     "db:migrate": "prisma migrate dev",
     "db:seed": "prisma db seed",
