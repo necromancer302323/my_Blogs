@@ -9,6 +9,6 @@ export default defineConfig({
   },
   datasource: {
     // Placeholder lets `prisma generate` run without a database (e.g. fresh clones).
-    url: process.env.DATABASE_URL ?? 'postgresql://placeholder:placeholder@localhost:5432/placeholder',
+    url: process.env.DATABASE_URL || process.env.POSTGRES_URL || 'postgresql://placeholder:placeholder@localhost:5432/placeholder',
   },
 })
